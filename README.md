@@ -3,6 +3,7 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/aarsydesign/pushnotif-mcp)
 [![AllMCPs Verified](https://allmcps.com/api/badge/pushnotif-official-mcp-server?metric=upvotes)](https://allmcps.com/mcp/pushnotif-official-mcp-server?verify=5d7c8dc2-8647-4fdb-ad21-2415caabb320)
 [![AgentShield Security](https://merx.help/badge/A+.svg)](https://merx.help/shield)
+[![PushNotif Official MCP Server — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-aarsydesign-pushnotif-mcp?utm_source=badge)
 
 [![MCP Protocol](https://img.shields.io/badge/MCP-2024--11--05-2563eb?style=flat-square)](https://modelcontextprotocol.io)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-10b981?style=flat-square)](https://nodejs.org)
