@@ -1,5 +1,7 @@
 # 🔔 PushNotif MCP Server (`pushnotif-mcp-server`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aarsydesign-pushnotif-mcp-a2777b0e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aarsydesign-pushnotif-mcp-a2777b0e)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/aarsydesign/pushnotif-mcp)
 [![AllMCPs Verified](https://allmcps.com/api/badge/pushnotif-official-mcp-server?metric=upvotes)](https://allmcps.com/mcp/pushnotif-official-mcp-server?verify=5d7c8dc2-8647-4fdb-ad21-2415caabb320)
 [![AgentShield Security](https://merx.help/badge/A+.svg)](https://merx.help/shield)
